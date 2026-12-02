@@ -1,0 +1,4 @@
+__pycache__/
+.DS_Store
+Assignment6_KVCache/data/
+Assignment6_KVCache/checkpoint/*.pt
